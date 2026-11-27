@@ -40,8 +40,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${playfair.variable} ${sourceSans.variable} ${jetbrains.variable}`}>
-      <body className="bg-brand-navy text-brand-cream font-body antialiased">
+    <html lang="pt-BR" suppressHydrationWarning className={`${playfair.variable} ${sourceSans.variable} ${jetbrains.variable}`}>
+      <body suppressHydrationWarning className="bg-brand-navy text-brand-cream font-body antialiased">
         <AuthProvider>
           {children}
           <Toaster
